@@ -223,3 +223,4 @@ With 15% of the chips flipped at random, accuracy is 84.0% when trained with noi
 
 [@jatinshiba](https://github.com/jatinshiba)
 
+**Acknowledgements.** Idea based on an existing wafer-map project. Code and experiments were done with the help of Claude (AI assistant).
