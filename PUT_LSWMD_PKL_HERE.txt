@@ -1,0 +1,1 @@
+Put LSWMD.pkl here (about 2 GB): https://www.kaggle.com/datasets/qingyi/wm811k-wafer-map

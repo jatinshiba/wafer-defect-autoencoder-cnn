@@ -1,0 +1,19 @@
+# data (about 2 GB, downloaded separately)
+/data/*
+!/data/raw/
+/data/raw/*
+!/data/raw/PUT_LSWMD_PKL_HERE.txt
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# system and private files
+.env
+.DS_Store
+.vscode/
+.idea/

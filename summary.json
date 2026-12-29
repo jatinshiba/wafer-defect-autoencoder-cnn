@@ -1,0 +1,301 @@
+{
+  "cleaned": {
+    "seeds": 1,
+    "accuracy": {
+      "mean": 0.9030825496342738,
+      "sd": null
+    },
+    "macro_precision": {
+      "mean": 0.8359845185761361,
+      "sd": null
+    },
+    "macro_recall": {
+      "mean": 0.871540505862136,
+      "sd": null
+    },
+    "macro_f1": {
+      "mean": 0.8507311600051576,
+      "sd": null
+    },
+    "weighted_precision": {
+      "mean": 0.9024894276591577,
+      "sd": null
+    }
+  },
+  "main_f10": {
+    "seeds": 3,
+    "accuracy": {
+      "mean": 0.912748171368861,
+      "sd": 0.0024920041834298307
+    },
+    "macro_precision": {
+      "mean": 0.8516521617828007,
+      "sd": 0.0071123355051216355
+    },
+    "macro_recall": {
+      "mean": 0.8674448685369233,
+      "sd": 0.009647351318297834
+    },
+    "macro_f1": {
+      "mean": 0.856270702774759,
+      "sd": 0.000883609725223796
+    },
+    "weighted_precision": {
+      "mean": 0.9133038438477138,
+      "sd": 0.0024308089506310726
+    }
+  },
+  "main_f2": {
+    "seeds": 3,
+    "accuracy": {
+      "mean": 0.8804423545802856,
+      "sd": 0.0040498139861489015
+    },
+    "macro_precision": {
+      "mean": 0.8117828313944283,
+      "sd": 0.007330194545586044
+    },
+    "macro_recall": {
+      "mean": 0.8317074657927431,
+      "sd": 0.00954227381169319
+    },
+    "macro_f1": {
+      "mean": 0.8167899025201714,
+      "sd": 0.006511818381825206
+    },
+    "weighted_precision": {
+      "mean": 0.8829107790377816,
+      "sd": 0.004365965282291588
+    }
+  },
+  "main": {
+    "seeds": 3,
+    "accuracy": {
+      "mean": 0.9333855799373042,
+      "sd": 0.0013823152095426496
+    },
+    "macro_precision": {
+      "mean": 0.895507281906038,
+      "sd": 0.010175324190236881
+    },
+    "macro_recall": {
+      "mean": 0.8938785128579196,
+      "sd": 0.0008565354062053941
+    },
+    "macro_f1": {
+      "mean": 0.8929130732449327,
+      "sd": 0.005748780975412098
+    },
+    "weighted_precision": {
+      "mean": 0.9334736853321851,
+      "sd": 0.0007823723573075145
+    }
+  },
+  "nine_class_random": {
+    "seeds": 1,
+    "accuracy": {
+      "mean": 0.9751292115182839,
+      "sd": null
+    },
+    "macro_precision": {
+      "mean": 0.9242730244861223,
+      "sd": null
+    },
+    "macro_recall": {
+      "mean": 0.8164666675078506,
+      "sd": null
+    },
+    "macro_f1": {
+      "mean": 0.8604262323414368,
+      "sd": null
+    },
+    "weighted_precision": {
+      "mean": 0.9742162964923127,
+      "sd": null
+    }
+  },
+  "nine_class": {
+    "seeds": 1,
+    "accuracy": {
+      "mean": 0.9741273910471308,
+      "sd": null
+    },
+    "macro_precision": {
+      "mean": 0.908575265968272,
+      "sd": null
+    },
+    "macro_recall": {
+      "mean": 0.8208758542085792,
+      "sd": null
+    },
+    "macro_f1": {
+      "mean": 0.8586384246951577,
+      "sd": null
+    },
+    "weighted_precision": {
+      "mean": 0.9729979507251061,
+      "sd": null
+    }
+  },
+  "no_noise": {
+    "seeds": 3,
+    "accuracy": {
+      "mean": 0.9373040752351097,
+      "sd": 0.0007836990595611049
+    },
+    "macro_precision": {
+      "mean": 0.8958394788895027,
+      "sd": 0.009128438820921472
+    },
+    "macro_recall": {
+      "mean": 0.9042332004568466,
+      "sd": 0.0018078092952515256
+    },
+    "macro_f1": {
+      "mean": 0.8994156507156742,
+      "sd": 0.005706253632519084
+    },
+    "weighted_precision": {
+      "mean": 0.9375347455160506,
+      "sd": 0.00042603489636718365
+    }
+  },
+  "random_split": {
+    "seeds": 1,
+    "accuracy": {
+      "mean": 0.9461859979101358,
+      "sd": null
+    },
+    "macro_precision": {
+      "mean": 0.9099673035387577,
+      "sd": null
+    },
+    "macro_recall": {
+      "mean": 0.9100246846823563,
+      "sd": null
+    },
+    "macro_f1": {
+      "mean": 0.9071128353559266,
+      "sd": null
+    },
+    "weighted_precision": {
+      "mean": 0.9472395247939573,
+      "sd": null
+    }
+  },
+  "scratch_f10": {
+    "seeds": 3,
+    "accuracy": {
+      "mean": 0.9095262974573318,
+      "sd": 0.0039300885044920705
+    },
+    "macro_precision": {
+      "mean": 0.8442958915047069,
+      "sd": 0.0011662965245644683
+    },
+    "macro_recall": {
+      "mean": 0.8621752216788519,
+      "sd": 0.01556818355210168
+    },
+    "macro_f1": {
+      "mean": 0.8495074691426544,
+      "sd": 0.007124181118188499
+    },
+    "weighted_precision": {
+      "mean": 0.910112184741717,
+      "sd": 0.0032240638669185
+    }
+  },
+  "scratch_f2": {
+    "seeds": 3,
+    "accuracy": {
+      "mean": 0.880790665273424,
+      "sd": 0.00483339919414071
+    },
+    "macro_precision": {
+      "mean": 0.8142194320224876,
+      "sd": 0.0019255021309538922
+    },
+    "macro_recall": {
+      "mean": 0.8181756559415564,
+      "sd": 0.01877519741433625
+    },
+    "macro_f1": {
+      "mean": 0.8122015272665513,
+      "sd": 0.008105977073207316
+    },
+    "weighted_precision": {
+      "mean": 0.8835846044096051,
+      "sd": 0.0028008858998065703
+    }
+  },
+  "scratch": {
+    "seeds": 3,
+    "accuracy": {
+      "mean": 0.933995123650296,
+      "sd": 0.002282365451424785
+    },
+    "macro_precision": {
+      "mean": 0.8903137079672382,
+      "sd": 0.004990017131656065
+    },
+    "macro_recall": {
+      "mean": 0.9010638301747322,
+      "sd": 0.0007947416720626477
+    },
+    "macro_f1": {
+      "mean": 0.8939183974990706,
+      "sd": 0.0031917503313259443
+    },
+    "weighted_precision": {
+      "mean": 0.9344900655259644,
+      "sd": 0.0023408616301701123
+    }
+  },
+  "latent_logistic_regression": {
+    "seeds": 1,
+    "accuracy": {
+      "mean": 0.7878787878787878,
+      "sd": null
+    },
+    "macro_precision": {
+      "mean": 0.7000090794718534,
+      "sd": null
+    },
+    "macro_recall": {
+      "mean": 0.7552014851009965,
+      "sd": null
+    },
+    "macro_f1": {
+      "mean": 0.710073065841573,
+      "sd": null
+    },
+    "weighted_precision": {
+      "mean": 0.8215910723104818,
+      "sd": null
+    }
+  },
+  "random_forest": {
+    "seeds": 1,
+    "accuracy": {
+      "mean": 0.9294670846394985,
+      "sd": null
+    },
+    "macro_precision": {
+      "mean": 0.8934888011348079,
+      "sd": null
+    },
+    "macro_recall": {
+      "mean": 0.8873129854800468,
+      "sd": null
+    },
+    "macro_f1": {
+      "mean": 0.8894320741151622,
+      "sd": null
+    },
+    "weighted_precision": {
+      "mean": 0.9297957026393959,
+      "sd": null
+    }
+  }
+}

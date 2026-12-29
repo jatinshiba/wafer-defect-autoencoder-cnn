@@ -1,0 +1,392 @@
+{
+  "params": {
+    "noise_max": 0.05884329509962544,
+    "lr": 0.005572795261198814,
+    "encoder_lr_scale": 0.5954483784951762,
+    "weight_decay": 0.008841365246454978,
+    "spatial_dropout": 0.09361125976994866,
+    "head_dropout": 0.22492152932325668,
+    "label_smoothing": 0.061073885505222206,
+    "class_weight_power": 0.23306681006204633
+  },
+  "val_macro_f1": 0.8675092273712826,
+  "default_val_macro_f1": 0.8475158154158056,
+  "trials": 24,
+  "completed": 16,
+  "pruned": 8,
+  "training_wafers_per_trial": 7142,
+  "epochs_per_trial": 5,
+  "minutes": 17.273606952031454,
+  "importance": {
+    "lr": 0.3959552081862092,
+    "encoder_lr_scale": 0.28537947245926054,
+    "class_weight_power": 0.12672762350345046,
+    "spatial_dropout": 0.055527568105866246,
+    "head_dropout": 0.048905251125236984,
+    "noise_max": 0.0357579782951368,
+    "weight_decay": 0.032080025103309234,
+    "label_smoothing": 0.01966687322153042
+  },
+  "history": [
+    {
+      "trial": 0,
+      "state": "COMPLETE",
+      "value": 0.8475158154158056,
+      "params": {
+        "noise_max": 0.05,
+        "lr": 0.003,
+        "encoder_lr_scale": 0.5,
+        "weight_decay": 0.01,
+        "spatial_dropout": 0.1,
+        "head_dropout": 0.3,
+        "label_smoothing": 0.05,
+        "class_weight_power": 0.5
+      }
+    },
+    {
+      "trial": 1,
+      "state": "COMPLETE",
+      "value": 0.774353526395225,
+      "params": {
+        "noise_max": 0.05488135039273248,
+        "lr": 0.00368356162276608,
+        "encoder_lr_scale": 0.40064836619643945,
+        "weight_decay": 0.004311710058685493,
+        "spatial_dropout": 0.1270964398016714,
+        "head_dropout": 0.3875364678399937,
+        "label_smoothing": 0.04375872112626925,
+        "class_weight_power": 0.8917730007820798
+      }
+    },
+    {
+      "trial": 2,
+      "state": "COMPLETE",
+      "value": 0.6505965385765728,
+      "params": {
+        "noise_max": 0.09636627605010294,
+        "lr": 0.0011509493017917212,
+        "encoder_lr_scale": 0.6190490166774184,
+        "weight_decay": 0.003860866271460547,
+        "spatial_dropout": 0.1704133683281797,
+        "head_dropout": 0.5553579829755966,
+        "label_smoothing": 0.007103605819788694,
+        "class_weight_power": 0.08712929970154071
+      }
+    },
+    {
+      "trial": 3,
+      "state": "COMPLETE",
+      "value": 0.7893433790934451,
+      "params": {
+        "noise_max": 0.002021839744032572,
+        "lr": 0.0055603268390997775,
+        "encoder_lr_scale": 0.6000075993611754,
+        "weight_decay": 0.04074144654166233,
+        "spatial_dropout": 0.2935855026698292,
+        "head_dropout": 0.4794951385300341,
+        "label_smoothing": 0.04614793622529319,
+        "class_weight_power": 0.7805291762864555
+      }
+    },
+    {
+      "trial": 4,
+      "state": "COMPLETE",
+      "value": 0.743167879782626,
+      "params": {
+        "noise_max": 0.011827442586893323,
+        "lr": 0.0028290679374167807,
+        "encoder_lr_scale": 0.1391083782005788,
+        "weight_decay": 0.06823493012435795,
+        "spatial_dropout": 0.15655449652502149,
+        "head_dropout": 0.24879716399431415,
+        "label_smoothing": 0.0264555612104627,
+        "class_weight_power": 0.7742336894342167
+      }
+    },
+    {
+      "trial": 5,
+      "state": "COMPLETE",
+      "value": 0.6937049096104306,
+      "params": {
+        "noise_max": 0.04561503322165486,
+        "lr": 0.002201796786541388,
+        "encoder_lr_scale": 0.10442146944938348,
+        "weight_decay": 0.007126995609048582,
+        "spatial_dropout": 0.1836287168167264,
+        "head_dropout": 0.37016039812485413,
+        "label_smoothing": 0.09437480785146242,
+        "class_weight_power": 0.6818202991034834
+      }
+    },
+    {
+      "trial": 6,
+      "state": "PRUNED",
+      "value": 0.5688878237858661,
+      "params": {
+        "noise_max": 0.035950790057378605,
+        "lr": 0.0013888902467760666,
+        "encoder_lr_scale": 0.4984610132094825,
+        "weight_decay": 0.0001515920461138471,
+        "spatial_dropout": 0.2000300146337003,
+        "head_dropout": 0.4023827217708956,
+        "label_smoothing": 0.021038256107384093,
+        "class_weight_power": 0.1289262976548533
+      }
+    },
+    {
+      "trial": 7,
+      "state": "PRUNED",
+      "value": 0.5484037761748246,
+      "params": {
+        "noise_max": 0.03154283509241839,
+        "lr": 0.001074010821438568,
+        "encoder_lr_scale": 0.3717036026537111,
+        "weight_decay": 0.0020692098656538366,
+        "spatial_dropout": 0.2965121514177678,
+        "head_dropout": 0.06122688644881684,
+        "label_smoothing": 0.020887675609483472,
+        "class_weight_power": 0.16130951788499626
+      }
+    },
+    {
+      "trial": 8,
+      "state": "COMPLETE",
+      "value": 0.829506082121285,
+      "params": {
+        "noise_max": 0.06876217160195264,
+        "lr": 0.0015569665147172783,
+        "encoder_lr_scale": 0.9742845168951465,
+        "weight_decay": 0.0006811889921863292,
+        "spatial_dropout": 0.05710951347380803,
+        "head_dropout": 0.18579942804755178,
+        "label_smoothing": 0.0654571311493595,
+        "class_weight_power": 0.5186983143870448
+      }
+    },
+    {
+      "trial": 9,
+      "state": "COMPLETE",
+      "value": 0.8010627527688207,
+      "params": {
+        "noise_max": 0.06309717415858224,
+        "lr": 0.00858057355454544,
+        "encoder_lr_scale": 0.6183804161959598,
+        "weight_decay": 0.09302035240125325,
+        "spatial_dropout": 0.1086070515333935,
+        "head_dropout": 0.45969217840387944,
+        "label_smoothing": 0.04578890610396421,
+        "class_weight_power": 0.7409924021012819
+      }
+    },
+    {
+      "trial": 10,
+      "state": "COMPLETE",
+      "value": 0.8065419206091521,
+      "params": {
+        "noise_max": 0.06664181853945501,
+        "lr": 0.005359666179297886,
+        "encoder_lr_scale": 0.2865629254322058,
+        "weight_decay": 0.03326151489809355,
+        "spatial_dropout": 0.17624510214926406,
+        "head_dropout": 0.3251620128572186,
+        "label_smoothing": 0.09599008051874647,
+        "class_weight_power": 0.6289744271966313
+      }
+    },
+    {
+      "trial": 11,
+      "state": "COMPLETE",
+      "value": 0.8253683756240529,
+      "params": {
+        "noise_max": 0.047027254421911566,
+        "lr": 0.0008980642630671442,
+        "encoder_lr_scale": 0.8270302394959982,
+        "weight_decay": 0.0006188731710001734,
+        "spatial_dropout": 0.11457437226050138,
+        "head_dropout": 0.09231269840335382,
+        "label_smoothing": 0.05569075794737287,
+        "class_weight_power": 0.4339251358035404
+      }
+    },
+    {
+      "trial": 12,
+      "state": "COMPLETE",
+      "value": 0.8383458419511862,
+      "params": {
+        "noise_max": 0.06307540294850125,
+        "lr": 0.002933724792045457,
+        "encoder_lr_scale": 0.5246167048509882,
+        "weight_decay": 0.000913523073245715,
+        "spatial_dropout": 0.04371371777314931,
+        "head_dropout": 0.11139989100273186,
+        "label_smoothing": 0.05184717229612994,
+        "class_weight_power": 0.5568644188982774
+      }
+    },
+    {
+      "trial": 13,
+      "state": "COMPLETE",
+      "value": 0.8666585608963799,
+      "params": {
+        "noise_max": 0.052517597156335555,
+        "lr": 0.005117336027047979,
+        "encoder_lr_scale": 0.6384458699454497,
+        "weight_decay": 0.003583339110440906,
+        "spatial_dropout": 0.11906983702329514,
+        "head_dropout": 0.05839516121736288,
+        "label_smoothing": 0.04352324129252395,
+        "class_weight_power": 0.3166149368165746
+      }
+    },
+    {
+      "trial": 14,
+      "state": "COMPLETE",
+      "value": 0.8325081102276374,
+      "params": {
+        "noise_max": 0.05227283106721168,
+        "lr": 0.0017719596622961316,
+        "encoder_lr_scale": 0.6546273003175495,
+        "weight_decay": 0.01602744287351847,
+        "spatial_dropout": 0.07209185171554562,
+        "head_dropout": 0.3190746679936866,
+        "label_smoothing": 0.05222624774470078,
+        "class_weight_power": 0.516589564091432
+      }
+    },
+    {
+      "trial": 15,
+      "state": "PRUNED",
+      "value": 0.7295131111947676,
+      "params": {
+        "noise_max": 0.03186981885436915,
+        "lr": 0.0029061558309771084,
+        "encoder_lr_scale": 0.7495288716316025,
+        "weight_decay": 0.002074470179589891,
+        "spatial_dropout": 0.15994003611830898,
+        "head_dropout": 0.14711397879006557,
+        "label_smoothing": 0.06809355631256402,
+        "class_weight_power": 0.4084339075327368
+      }
+    },
+    {
+      "trial": 16,
+      "state": "COMPLETE",
+      "value": 0.855805170119073,
+      "params": {
+        "noise_max": 0.0556732602187614,
+        "lr": 0.004824168867323253,
+        "encoder_lr_scale": 0.4076926188893172,
+        "weight_decay": 0.009562737340437829,
+        "spatial_dropout": 0.04973776695542036,
+        "head_dropout": 0.3211658055134356,
+        "label_smoothing": 0.05105203575932099,
+        "class_weight_power": 0.1524773867102374
+      }
+    },
+    {
+      "trial": 17,
+      "state": "COMPLETE",
+      "value": 0.8675092273712826,
+      "params": {
+        "noise_max": 0.05884329509962544,
+        "lr": 0.005572795261198814,
+        "encoder_lr_scale": 0.5954483784951762,
+        "weight_decay": 0.008841365246454978,
+        "spatial_dropout": 0.09361125976994866,
+        "head_dropout": 0.22492152932325668,
+        "label_smoothing": 0.061073885505222206,
+        "class_weight_power": 0.23306681006204633
+      }
+    },
+    {
+      "trial": 18,
+      "state": "PRUNED",
+      "value": 0.6626710229734056,
+      "params": {
+        "noise_max": 0.04418408863709326,
+        "lr": 0.005598599448365997,
+        "encoder_lr_scale": 0.5764582857204633,
+        "weight_decay": 0.003198296062286201,
+        "spatial_dropout": 0.02151236633016347,
+        "head_dropout": 0.1736645421807634,
+        "label_smoothing": 0.07979442091214552,
+        "class_weight_power": 0.3050172766330998
+      }
+    },
+    {
+      "trial": 19,
+      "state": "PRUNED",
+      "value": 0.8169693295360883,
+      "params": {
+        "noise_max": 0.06235940108452909,
+        "lr": 0.0064456405288729705,
+        "encoder_lr_scale": 0.465621758387277,
+        "weight_decay": 0.02732627957382393,
+        "spatial_dropout": 0.1077887061412917,
+        "head_dropout": 0.2750339659759784,
+        "label_smoothing": 0.06255651149136587,
+        "class_weight_power": 0.023140057582393403
+      }
+    },
+    {
+      "trial": 20,
+      "state": "PRUNED",
+      "value": 0.8140587953951111,
+      "params": {
+        "noise_max": 0.06714435786083381,
+        "lr": 0.002526934922089618,
+        "encoder_lr_scale": 0.453950888803897,
+        "weight_decay": 0.013618345600000435,
+        "spatial_dropout": 0.0505156487656746,
+        "head_dropout": 0.1932803523253469,
+        "label_smoothing": 0.06384441424039694,
+        "class_weight_power": 0.2611245891826839
+      }
+    },
+    {
+      "trial": 21,
+      "state": "COMPLETE",
+      "value": 0.8619542036753829,
+      "params": {
+        "noise_max": 0.05880523607617498,
+        "lr": 0.006728713147970853,
+        "encoder_lr_scale": 0.4294284589419217,
+        "weight_decay": 0.0016321362266140018,
+        "spatial_dropout": 0.09858158467504546,
+        "head_dropout": 0.26994129052369303,
+        "label_smoothing": 0.0386789790920977,
+        "class_weight_power": 0.360419653690061
+      }
+    },
+    {
+      "trial": 22,
+      "state": "PRUNED",
+      "value": 0.7134778837376217,
+      "params": {
+        "noise_max": 0.06948390915191244,
+        "lr": 0.006288105211053417,
+        "encoder_lr_scale": 0.7605556879470566,
+        "weight_decay": 0.0049925952918810565,
+        "spatial_dropout": 0.11386888694995265,
+        "head_dropout": 0.18841565861341955,
+        "label_smoothing": 0.04796189748064859,
+        "class_weight_power": 0.5221959186255877
+      }
+    },
+    {
+      "trial": 23,
+      "state": "PRUNED",
+      "value": 0.6814472155500562,
+      "params": {
+        "noise_max": 0.06770588261870127,
+        "lr": 0.0080937471088813,
+        "encoder_lr_scale": 0.6723093459319133,
+        "weight_decay": 0.0010628104964130708,
+        "spatial_dropout": 0.08845615467327564,
+        "head_dropout": 0.18008388499824202,
+        "label_smoothing": 0.033368646607608694,
+        "class_weight_power": 0.4758973608121476
+      }
+    }
+  ]
+}

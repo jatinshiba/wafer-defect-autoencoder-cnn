@@ -1,0 +1,37 @@
+# All settings in one place. Scripts read this file; the tuned values are written to
+# results/best_params.json by step 3 and override the classifier block below.
+seed: 0
+size: 64          # input side in pixels. Use 224 on a GPU; must be a multiple of 16
+width: 16         # channels in the first block; doubles every block
+latent: 128       # length of the compressed representation (3 x 64 x 64 = 12,288 numbers -> 128)
+kernel: 3         # first-layer kernel
+
+augment:
+  flip: true
+  rotate_deg: 180
+  translate: 0.05
+  shear_deg: 5
+  noise_max: 0.05 # each die flips good<->failed with a probability drawn from U(0, this)
+
+autoencoder:
+  epochs: 10
+  batch: 128
+  lr: 0.003
+  weight_decay: 0.0001
+  fail_weight: 3.0
+
+classifier:
+  epochs: 16
+  batch: 128
+  lr: 0.003
+  encoder_lr_scale: 0.5
+  weight_decay: 0.01
+  spatial_dropout: 0.1
+  head_dropout: 0.3
+  label_smoothing: 0.05
+  class_weight_power: 0.5
+
+tuning:
+  trials: 24
+  epochs: 5
+  train_fraction: 0.4
